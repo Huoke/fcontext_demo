@@ -1,0 +1,6 @@
+# 统一使用 LF 换行，避免在 Windows 上检出后把 Makefile / 源码改成 CRLF
+* text=auto eol=lf
+
+*.png binary
+*.gif binary
+*.jpg binary

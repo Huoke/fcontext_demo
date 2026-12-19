@@ -1,3 +1,5 @@
+![fcontext_demo 封面：x86-64 单线程内两块协程栈通过 jmp 完成上下文切换](doc/images/fcontext_cover.png)
+
 # fcontext_demo —— 在同一个线程里创建 / 切换协程栈（x86-64 + Linux）
 
 这是一份可以单步调试的最小 demo，用的就是 brpc `bthread/context.cpp` 里那段
